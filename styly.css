@@ -1,0 +1,29 @@
+.karta{
+    background-color: rgb(130, 174, 255);
+    margin: 10px;
+    border-radius: 5px;
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+}
+#bum{
+text-align: center;
+}
+
+    .kontejner-flex{
+        display: flex;
+        flex-wrap: wrap; 
+        justify-content: center; 
+        }
+
+    
+    .karta img{
+    width: 300px;
+    border-radius: 5px;
+    object-fit: cover;
+    }
+
+#k{
+    text-align: center;
+
+}
